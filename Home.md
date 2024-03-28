@@ -37,18 +37,18 @@ Response Status: 200 - OK
 }
 ```
 
-### Response (502 - Bad Gateway)
+### Response
 
 Request URL: https://www.slant3dapi.com/api/slicer <br>
 Request Method: POST <br>
-Response Time: xx.xx seconds <br>
+Response Time: 1.902 seconds <br>
 Response Status: 200 - OK
 
 ```
 {
   "message": "Slicing successful",
   "data": {
-    "price": xx.xx
+    "price": 11.8
   }
 }
 ```
