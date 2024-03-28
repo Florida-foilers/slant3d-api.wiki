@@ -53,4 +53,54 @@ Response Status: 200 - OK
 }
 ```
 
+## Test 3
+
+### Request
+```
+{ 
+   "fileURL": "https://raw.githubusercontent.com/Florida-foilers/slant3d-api/main/samples/Phone_Holder_x2.stl" 
+}
+```
+
+### Response
+
+Request URL: https://www.slant3dapi.com/api/slicer <br>
+Request Method: POST <br>
+Response Time: 2.512 seconds <br>
+Response Status: 200 - OK
+
+```
+{
+  "message": "Slicing successful",
+  "data": {
+    "price": 7.4
+  }
+}
+```
+
+## Test 4
+
+### Request
+```
+{ 
+   "fileURL": "https://raw.githubusercontent.com/Florida-foilers/slant3d-api/main/samples/Phone_Holder.stl" 
+}
+```
+
+### Response
+
+Request URL: https://www.slant3dapi.com/api/slicer <br>
+Request Method: POST <br>
+Response Time: 1.518 seconds <br>
+Response Status: 200 - OK
+
+```
+{
+  "message": "Slicing successful",
+  "data": {
+    "price": 5.2
+  }
+}
+```
+
 
