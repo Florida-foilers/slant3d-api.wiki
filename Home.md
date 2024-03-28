@@ -2,9 +2,10 @@ Welcome to the slant3d-api wiki!
 
 This github repository is for testing purposes.
 
-# Using Sample Files for Testing
+# Using Sample Files for Testing the Slicer Feature
+Slicing times ranged from 1.5 seconds for a small STL to 36.7 seconds for an STL that has the same shape as the first STL but with six of the same item.  The print cost is more economical per unit the more items on the print bed starting at $5.20 for a single item and $2.70 per item when printing 6 of them at once.
 
-## Test 1
+## Test 1 - Slicer
 
 ### Request
 ```
@@ -28,7 +29,7 @@ Response Status: 200 - OK
   }
 }
 ```
-## Test 2
+## Test 2 - Slicer
 
 ### Request
 ```
@@ -53,7 +54,7 @@ Response Status: 200 - OK
 }
 ```
 
-## Test 3
+## Test 3 - Slicer
 
 ### Request
 ```
@@ -78,7 +79,7 @@ Response Status: 200 - OK
 }
 ```
 
-## Test 4
+## Test 4 - Slicer
 
 ### Request
 ```
