@@ -1,4 +1,4 @@
-According to the API notes, it looks like my request needs to look like this.
+According to the API notes, it looks like the request needs to look like this.  Check out the [JSON schema](https://github.com/Florida-foilers/slant3d-api/blob/main/schemas/slant3d-api-schema-order.json) for details.
 
 ```
 {
